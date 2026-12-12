@@ -46,6 +46,8 @@ a.main:hover{box-shadow:0 0 40px rgba(200,150,255,.95)}
 .sec{font-family:Unbounded,sans-serif;font-weight:800;font-size:13px;letter-spacing:.18em;text-transform:uppercase;margin:18px 0 -2px;color:var(--pink);text-shadow:0 0 10px rgba(255,95,183,.8)}
 .sec.alt{margin-top:22px;color:var(--cyan);text-shadow:0 0 10px rgba(127,240,255,.7)}
 a.donat{--c:var(--pink);border-color:var(--pink);box-shadow:0 0 18px rgba(255,95,183,.45),inset 0 0 14px rgba(255,95,183,.15)}
+.empty{--c:var(--muted);display:flex;align-items:center;gap:16px;padding:20px;border:1px dashed var(--line);border-radius:14px;background:rgba(255,255,255,.04);color:var(--muted)}
+.empty .t b{color:var(--text)}
 a.event{--c:#ffd23f;border-color:#ffd23f;box-shadow:0 0 18px rgba(255,210,63,.4),inset 0 0 14px rgba(255,210,63,.12)}
 .license{display:block;width:100%;max-width:520px;height:auto;margin-top:34px;border-radius:18px;transform:rotate(-1.5deg);border:1px solid rgba(255,255,255,.25);box-shadow:0 0 22px rgba(166,107,255,.65),0 0 60px rgba(255,95,183,.3);transition:transform .3s}
 .license:hover{transform:rotate(0) scale(1.02)}
@@ -73,10 +75,10 @@ a.event{--c:#ffd23f;border-color:#ffd23f;box-shadow:0 0 18px rgba(255,210,63,.4)
       <span class="t"><b>DONAT</b><small>Поддержите меня</small></span><span class="arr">›</span>
     </a>
     <div class="sec">Ивенты</div>
-    <a class="link event" href="https://spotarmihail-eng.github.io/glay-2026/#homeglay-2026" target="_blank" rel="noopener">
+    <div class="empty">
       <span class="ic"><svg viewBox="0 0 24 24"><path d="m12 2 3 6.500 7 .9-5.100 4.900 1.300 7L12 17.800 5.800 21.300l1.300-7L2 9.400l7-.9L12 2Z"/></svg></span>
-      <span class="t"><b>Glay 2026</b><small>Голосуй за любимого стримера</small></span><span class="arr">›</span>
-    </a>
+      <span class="t"><b>Сейчас ивентов нет</b><small>Загляни позже</small></span>
+    </div>
     <div class="sec alt">Ссылки</div>
     <a class="link" style="--c:#4cc3ff" href="https://t.me/Danfnaf12" target="_blank" rel="noopener">
       <span class="ic"><svg viewBox="0 0 24 24"><path d="M21.500 3.500 2.700 10.800c-.8.300-.8 1.400 0 1.600l4.700 1.500 1.800 5.600c.2.600 1 .8 1.400.3l2.600-2.600 4.800 3.500c.6.400 1.400.1 1.600-.6L22.900 4.900c.2-.9-.6-1.700-1.400-1.400ZM9.500 13.500l8.100-5.100-6.500 6.200-.3 3-1.300-4.100Z"/></svg></span>
