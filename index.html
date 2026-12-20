@@ -51,13 +51,16 @@ a.donat{--c:var(--pink);border-color:var(--pink);box-shadow:0 0 18px rgba(255,95
 a.event{--c:#ffd23f;border-color:#ffd23f;box-shadow:0 0 18px rgba(255,210,63,.4),inset 0 0 14px rgba(255,210,63,.12)}
 .license{display:block;width:100%;max-width:520px;height:auto;margin-top:34px;border-radius:18px;transform:rotate(-1.5deg);border:1px solid rgba(255,255,255,.25);box-shadow:0 0 22px rgba(166,107,255,.65),0 0 60px rgba(255,95,183,.3);transition:transform .3s}
 .license:hover{transform:rotate(0) scale(1.02)}
+.back{position:absolute;top:calc(14px + env(safe-area-inset-top,0px));left:18px;z-index:5;display:inline-flex;align-items:center;gap:6px;padding:9px 16px;border-radius:99px;border:1px solid var(--cyan);color:var(--text);background:var(--card);backdrop-filter:blur(6px);text-decoration:none;font-weight:700;font-size:14px;box-shadow:0 0 14px rgba(127,240,255,.45);transition:transform .15s,box-shadow .15s}
+.back:hover,.back:focus-visible{transform:translateX(-3px);box-shadow:0 0 22px rgba(127,240,255,.8);outline:none}
 @media (prefers-reduced-motion:no-preference){.tag{animation:flick 5s infinite}}
 @keyframes flick{0%,92%,100%{opacity:1}94%{opacity:.55}96%{opacity:1}98%{opacity:.7}}
-@media (max-width:900px){.wrap{grid-template-columns:1fr;gap:40px;padding:36px 18px}}
+@media (max-width:900px){.wrap{grid-template-columns:1fr;gap:40px;padding:76px 18px 36px}}
 @media (max-width:1200px) and (min-width:901px){.wrap{gap:80px;padding:90px 32px}}
 </style>
 </head>
 <body>
+<a class="back" href="https://spotarmihail-eng.github.io/YMTT/">← На главную</a>
 <main class="wrap">
   <header>
     <h1><span>Danfnaf</span><span>12</span></h1>
