@@ -53,6 +53,7 @@ a.event{--c:#ffd23f;border-color:#ffd23f;box-shadow:0 0 18px rgba(255,210,63,.4)
 .license:hover{transform:rotate(0) scale(1.02)}
 .back{position:absolute;top:calc(14px + env(safe-area-inset-top,0px));left:18px;z-index:5;display:inline-flex;align-items:center;gap:6px;padding:9px 16px;border-radius:99px;border:1px solid var(--cyan);color:var(--text);background:var(--card);backdrop-filter:blur(6px);text-decoration:none;font-weight:700;font-size:14px;box-shadow:0 0 14px rgba(127,240,255,.45);transition:transform .15s,box-shadow .15s}
 .back:hover,.back:focus-visible{transform:translateX(-3px);box-shadow:0 0 22px rgba(127,240,255,.8);outline:none}
+[hidden]{display:none!important}
 @media (prefers-reduced-motion:no-preference){.tag{animation:flick 5s infinite}}
 @keyframes flick{0%,92%,100%{opacity:1}94%{opacity:.55}96%{opacity:1}98%{opacity:.7}}
 @media (max-width:900px){.wrap{grid-template-columns:1fr;gap:40px;padding:76px 18px 36px}}
@@ -78,7 +79,11 @@ a.event{--c:#ffd23f;border-color:#ffd23f;box-shadow:0 0 18px rgba(255,210,63,.4)
       <span class="t"><b>DONAT</b><small>Поддержите меня</small></span><span class="arr">›</span>
     </a>
     <div class="sec">Ивенты</div>
-    <div class="empty">
+    <a class="link event" id="nyEv" href="https://spotarmihail-eng.github.io/YMTT/#newyear" target="_blank" rel="noopener">
+      <span class="ic" style="font-size:20px">🎄</span>
+      <span class="t"><b>Новогодний ивент 🎄</b><small>Регистрируйся на YMTT: достижение, баллы и новогодние украшения профиля</small></span><span class="arr">›</span>
+    </a>
+    <div class="empty" id="noEv" hidden>
       <span class="ic"><svg viewBox="0 0 24 24"><path d="m12 2 3 6.500 7 .9-5.100 4.900 1.300 7L12 17.800 5.800 21.300l1.300-7L2 9.400l7-.9L12 2Z"/></svg></span>
       <span class="t"><b>Сейчас ивентов нет</b><small>Загляни позже</small></span>
     </div>
@@ -117,5 +122,6 @@ a.event{--c:#ffd23f;border-color:#ffd23f;box-shadow:0 0 18px rgba(255,210,63,.4)
     </a>
   </nav>
 </main>
+<script>(function(){var on=Date.now()<Date.UTC(2027,0,15);document.getElementById("nyEv").hidden=!on;document.getElementById("noEv").hidden=on})();</script>
 </body>
 </html>
